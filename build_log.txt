@@ -1,0 +1,212 @@
+[ +312 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[        ] executing: [c:\Projects\Flutter\flutter_sdk/] git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[ +119 ms] Exit code 0 from: git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[        ] 2026-03-03 16:03:22 -0800
+[  +19 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +107 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +36 ms] executing: [C:\Projects\Flutter\orenes_mobile_poc/] c:\Projects\Flutter\flutter_sdk\bin\cache\dart-sdk\bin\dart pub --suppress-analytics --directory . get --example
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 93.0.0 (97.0.0 available)
+  analyzer 10.0.1 (11.0.0 available)
+  drift 2.31.0 (2.32.0 available)
+  drift_dev 2.31.0 (2.32.0 available)
+  drift_flutter 0.2.8 (0.3.0 available)
+  flutter_lints 3.0.2 (6.0.0 available)
+  lints 3.0.0 (6.1.0 available)
+  meta 1.17.0 (1.18.1 available)
+  source_gen 4.2.0 (4.2.1 available)
+  sqlite3 2.9.4 (3.2.0 available)
+  sqlite3_flutter_libs 0.5.42 (0.6.0+eol available)
+  sqlparser 0.43.1 (0.44.2 available)
+Got dependencies!
+12 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+[ +508 ms] Found plugin sqlite3_flutter_libs at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\sqlite3_flutter_libs-0.5.42\
+[   +4 ms] Found plugin speech_to_text at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text-7.3.0\
+[   +2 ms] Found plugin speech_to_text_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text_windows-1.0.0+beta.8\
+[   +8 ms] Found plugin path_provider at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +3 ms] Found plugin path_provider_linux at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +2 ms] Found plugin path_provider_foundation at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[   +5 ms] Found plugin path_provider_android at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[   +3 ms] Found plugin flutter_tts at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_tts-4.2.5\
+[   +4 ms] Found plugin audioplayers at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers-6.6.0\
+[   +3 ms] Found plugin audioplayers_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_windows-4.3.0\
+[   +2 ms] Found plugin audioplayers_web at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_web-5.2.0\
+[   +1 ms] Found plugin audioplayers_linux at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_linux-4.2.1\
+[   +1 ms] Found plugin audioplayers_darwin at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_darwin-6.4.0\
+[   +1 ms] Found plugin audioplayers_android at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_android-5.2.1\
+[  +75 ms] Found plugin sqlite3_flutter_libs at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\sqlite3_flutter_libs-0.5.42\
+[   +1 ms] Found plugin speech_to_text at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text-7.3.0\
+[   +1 ms] Found plugin speech_to_text_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text_windows-1.0.0+beta.8\
+[   +5 ms] Found plugin path_provider at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[        ] Found plugin path_provider_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +2 ms] Found plugin path_provider_linux at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +2 ms] Found plugin path_provider_foundation at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[   +3 ms] Found plugin path_provider_android at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[   +1 ms] Found plugin flutter_tts at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_tts-4.2.5\
+[   +2 ms] Found plugin audioplayers at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers-6.6.0\
+[   +2 ms] Found plugin audioplayers_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_windows-4.3.0\
+[   +1 ms] Found plugin audioplayers_web at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_web-5.2.0\
+[        ] Found plugin audioplayers_linux at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_linux-4.2.1\
+[   +1 ms] Found plugin audioplayers_darwin at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_darwin-6.4.0\
+[        ] Found plugin audioplayers_android at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_android-5.2.1\
+[   +6 ms] Skipping generating web_plugin_registrant.dart because it is up-to-date.
+[  +55 ms] Found plugin sqlite3_flutter_libs at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\sqlite3_flutter_libs-0.5.42\
+[   +1 ms] Found plugin speech_to_text at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text-7.3.0\
+[        ] Found plugin speech_to_text_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text_windows-1.0.0+beta.8\
+[   +5 ms] Found plugin path_provider at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[        ] Found plugin path_provider_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +2 ms] Found plugin path_provider_linux at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +1 ms] Found plugin path_provider_foundation at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[   +4 ms] Found plugin path_provider_android at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[   +1 ms] Found plugin flutter_tts at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_tts-4.2.5\
+[   +2 ms] Found plugin audioplayers at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers-6.6.0\
+[   +2 ms] Found plugin audioplayers_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_windows-4.3.0\
+[   +1 ms] Found plugin audioplayers_web at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_web-5.2.0\
+[        ] Found plugin audioplayers_linux at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_linux-4.2.1\
+[        ] Found plugin audioplayers_darwin at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_darwin-6.4.0\
+[        ] Found plugin audioplayers_android at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_android-5.2.1\
+[   +4 ms] Generating C:\Projects\Flutter\orenes_mobile_poc\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[   +1 ms] Skipping generating GeneratedPluginRegistrant.java because it is up-to-date.
+[   +3 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[ +114 ms] Launching lib\main.dart on Chrome in debug mode...
+[  +46 ms] Initializing file store
+[   +1 ms] Done initializing file store
+[   +7 ms] Skipping target: gen_localizations
+[   +1 ms] Skipping target: gen_dart_plugin_registrant
+[   +1 ms] Skipping target: _composite
+[        ] complete
+[        ] Updating assets
+[        ] runHooks() with {TargetFile: C:\Projects\Flutter\orenes_mobile_poc\lib\main.dart, BuildMode: debug} and TargetPlatform.web_javascript
+[        ] runHooks() - will perform dart build
+[   +1 ms] Initializing file store
+[        ] Done initializing file store
+[   +9 ms] Skipping target: dart_build
+[        ] Persisting file store
+[   +2 ms] Done persisting file store
+[   +3 ms] runHooks() - done
+[ +118 ms] Waiting for connection from debug service on Chrome...
+[ +116 ms] Found plugin sqlite3_flutter_libs at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\sqlite3_flutter_libs-0.5.42\
+[   +1 ms] Found plugin speech_to_text at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text-7.3.0\
+[   +1 ms] Found plugin speech_to_text_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text_windows-1.0.0+beta.8\
+[   +5 ms] Found plugin path_provider at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +2 ms] Found plugin path_provider_linux at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +1 ms] Found plugin path_provider_foundation at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[   +7 ms] Found plugin path_provider_android at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[   +2 ms] Found plugin flutter_tts at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_tts-4.2.5\
+[   +3 ms] Found plugin audioplayers at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers-6.6.0\
+[   +2 ms] Found plugin audioplayers_windows at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_windows-4.3.0\
+[   +1 ms] Found plugin audioplayers_web at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_web-5.2.0\
+[   +1 ms] Found plugin audioplayers_linux at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_linux-4.2.1\
+[   +1 ms] Found plugin audioplayers_darwin at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_darwin-6.4.0\
+[   +1 ms] Found plugin audioplayers_android at C:\Users\fulgencio.nicolas\AppData\Local\Pub\Cache\hosted\pub.dev\audioplayers_android-5.2.1\
+[  +37 ms] shaderc command: [c:\Projects\Flutter\flutter_sdk\bin\cache\artifacts\engine\windows-x64\impellerc.exe, --sksl, --iplr, --json, --sl=build\flutter_assets\shaders/ink_sparkle.frag, --spirv=build\flutter_assets\shaders/ink_sparkle.frag.spirv, --input=c:\Projects\Flutter\flutter_sdk\packages\flutter\lib\src\material\shaders\ink_sparkle.frag, --input-type=frag, --include=c:\Projects\Flutter\flutter_sdk\packages\flutter\lib\src\material\shaders, --include=c:\Projects\Flutter\flutter_sdk\bin\cache\artifacts\engine\windows-x64\shader_lib]
+[   +1 ms] shaderc command: [c:\Projects\Flutter\flutter_sdk\bin\cache\artifacts\engine\windows-x64\impellerc.exe, --sksl, --iplr, --json, --sl=build\flutter_assets\shaders/stretch_effect.frag, --spirv=build\flutter_assets\shaders/stretch_effect.frag.spirv, --input=c:\Projects\Flutter\flutter_sdk\packages\flutter\lib\src\material\shaders\stretch_effect.frag, --input-type=frag, --include=c:\Projects\Flutter\flutter_sdk\packages\flutter\lib\src\material\shaders, --include=c:\Projects\Flutter\flutter_sdk\bin\cache\artifacts\engine\windows-x64\shader_lib]
+[ +314 ms] <- reset
+[   +3 ms] c:\Projects\Flutter\flutter_sdk\bin\cache\dart-sdk\bin\dartaotruntime.exe c:\Projects\Flutter\flutter_sdk\bin\cache\dart-sdk\bin\snapshots\frontend_server_aot.dart.snapshot --sdk-root c:\Projects\Flutter\flutter_sdk\bin\cache\flutter_web_sdk/ --incremental --target=dartdevc --experimental-emit-debug-metadata -DFLUTTER_VERSION=3.41.4 -DFLUTTER_CHANNEL=stable -DFLUTTER_GIT_URL=https://github.com/flutter/flutter.git -DFLUTTER_FRAMEWORK_REVISION=ff37bef603 -DFLUTTER_ENGINE_REVISION=e4b8dca3f1 -DFLUTTER_DART_VERSION=3.11.1 --output-dill C:\Users\FULGEN~1.NIC\AppData\Local\Temp\flutter_tools.2f259ec6\flutter_tool.fe4ffe90\app.dill --packages C:\Projects\Flutter\orenes_mobile_poc\.dart_tool\package_config.json -Ddart.vm.profile=false -Ddart.vm.product=false --enable-asserts --track-widget-creation --filesystem-root C:\Users\FULGEN~1.NIC\AppData\Local\Temp\flutter_tools.2f259ec6\flutter_tools.d6d31ae3 --filesystem-scheme org-dartlang-app --initialize-from-dill build\8730b13ca0249799964d0a71255a8f3b.cache.dill.track.dill --platform file:///c:/Projects/Flutter/flutter_sdk/bin/cache/flutter_web_sdk/kernel/ddc_outline.dill --verbosity=error --dartdevc-canary --dartdevc-module-format=ddc
+[  +16 ms] <- compile org-dartlang-app:/web_entrypoint.dart
+[+1077 ms] lib/logic/conversational_provider.dart:420:83: Error: The method 'isLike' isn't defined for the type 'GeneratedColumn<String>'.
+[   +1 ms]  - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/fulgencio.nicolas/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.31.0/lib/src/runtime/query_builder/query_builder.dart').
+[        ] Try correcting the name to the name of an existing method, or defining a method named 'isLike'.
+[        ]         final results = await (_db.select(_db.salones)..where((tbl) => tbl.nombre.isLike('%$text%'))).get();
+[        ]                                                                                   ^^^^^^
+[        ] lib/logic/conversational_provider.dart:423:88: Error: The method 'isLike' isn't defined for the type 'GeneratedColumn<String>'.
+[        ]  - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/fulgencio.nicolas/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.31.0/lib/src/runtime/query_builder/query_builder.dart').
+[        ] Try correcting the name to the name of an existing method, or defining a method named 'isLike'.
+[        ]         final results = await (_db.select(_db.motivos)..where((tbl) => tbl.descripcion.isLike('%$text%'))).get();
+[        ]                                                                                        ^^^^^^
+[        ] lib/logic/conversational_provider.dart:426:84: Error: The method 'isLike' isn't defined for the type 'GeneratedColumn<String>'.
+[        ]  - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/fulgencio.nicolas/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.31.0/lib/src/runtime/query_builder/query_builder.dart').
+[        ] Try correcting the name to the name of an existing method, or defining a method named 'isLike'.
+[        ]         final results = await (_db.select(_db.tecnicos)..where((tbl) => tbl.nombre.isLike('%$text%'))).get();
+[        ]                                                                                    ^^^^^^
+[   +2 ms] lib/core/db/database.dart:50:74: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+[        ]  - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/fulgencio.nicolas/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.31.0/lib/src/runtime/data_class.dart').
+[        ]             TecnicosCompanion.insert(nombre: 'Fulgencio Nicol├ís', email: 'fulgencio@oraenes.com'),
+[        ]                                                                          ^
+[        ] lib/core/db/database.dart:51:67: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+[        ]  - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/fulgencio.nicolas/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.31.0/lib/src/runtime/data_class.dart').
+[        ]             TecnicosCompanion.insert(nombre: 'Juan P├®rez', email: 'juan@oraenes.com'),
+[        ]                                                                   ^
+[+10824 ms] Waiting for connection from debug service on Chrome... (completed in 12,4s)
+[        ] Synced 0.0MB.
+[        ] Failed to compile application.
+[   +1 ms] "flutter run" took 13.662ms.
+[  +69 ms] 
+           #0      throwToolExit (package:flutter_tools/src/base/common.dart:34:3)
+           #1      RunCommand.runCommand (package:flutter_tools/src/commands/run.dart:910:9)
+           <asynchronous suspension>
+           #2      FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1590:27)
+           <asynchronous suspension>
+           #3      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #4      CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+           <asynchronous suspension>
+           #5      FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:496:9)
+           <asynchronous suspension>
+           #6      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #7      FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:431:5)
+           <asynchronous suspension>
+           #8      FlutterCommandRunner.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:307:33)
+           <asynchronous suspension>
+           #9      run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:104:11)
+           <asynchronous suspension>
+           #10     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #11     main (package:flutter_tools/executable.dart:103:3)
+           <asynchronous suspension>
+
+
+[        ] Running 3 shutdown hooks
+[  +18 ms] Shutdown hooks complete
+[ +100 ms] exiting with code 1

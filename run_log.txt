@@ -1,0 +1,38 @@
+Launching lib\main.dart on Chrome in debug mode...
+Waiting for connection from debug service on Chrome...             10,9s
+
+Flutter run key commands.
+r Hot reload. 
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+Debug service listening on ws://127.0.0.1:32838/Ud5uuRWMFOQ=/ws
+A Dart VM Service on Chrome is available at: http://127.0.0.1:32838/Ud5uuRWMFOQ=
+The Flutter DevTools debugger and profiler on Chrome is available at: http://127.0.0.1:32838/Ud5uuRWMFOQ=/devtools/?uri=ws://127.0.0.1:32838/Ud5uuRWMFOQ=/ws
+Starting application from main method in: org-dartlang-app:/web_entrypoint.dart.
+[object SpeechSynthesisErrorEvent]
+STT Status: listening
+STT Status: listening
+STT Status: notListening
+STT Status: done
+Database validation error: Unsupported operation: Could not access the sql.js javascript library. The drift documentation contains instructions on how to setup drift the web, which might help you fix this.
+STT Status: listening
+STT Status: listening
+STT Status: notListening
+STT Status: done
+Database validation error: Unsupported operation: Could not access the sql.js javascript library. The drift documentation contains instructions on how to setup drift the web, which might help you fix this.
+STT Status: listening
+STT Status: listening
+STT Status: notListening
+STT Status: done
+Database validation error: Unsupported operation: Could not access the sql.js javascript library. The drift documentation contains instructions on how to setup drift the web, which might help you fix this.
+STT Status: listening
+STT Status: listening
+STT Status: notListening
+STT Status: done
+STT Status: listening
+STT Status: notListening
+STT Status: done

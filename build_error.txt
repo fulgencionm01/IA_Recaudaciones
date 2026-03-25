@@ -1,0 +1,27 @@
+Launching lib\main.dart on Chrome in debug mode...
+Waiting for connection from debug service on Chrome...          
+lib/logic/conversational_provider.dart:420:83: Error: The method 'isLike' isn't defined for the type 'GeneratedColumn<String>'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/fulgencio.nicolas/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.31.0/lib/src/runtime/query_builder/query_builder.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'isLike'.
+        final results = await (_db.select(_db.salones)..where((tbl) => tbl.nombre.isLike('%$text%'))).get();
+                                                                                  ^^^^^^
+lib/logic/conversational_provider.dart:423:88: Error: The method 'isLike' isn't defined for the type 'GeneratedColumn<String>'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/fulgencio.nicolas/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.31.0/lib/src/runtime/query_builder/query_builder.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'isLike'.
+        final results = await (_db.select(_db.motivos)..where((tbl) => tbl.descripcion.isLike('%$text%'))).get();
+                                                                                       ^^^^^^
+lib/logic/conversational_provider.dart:426:84: Error: The method 'isLike' isn't defined for the type 'GeneratedColumn<String>'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/fulgencio.nicolas/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.31.0/lib/src/runtime/query_builder/query_builder.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'isLike'.
+        final results = await (_db.select(_db.tecnicos)..where((tbl) => tbl.nombre.isLike('%$text%'))).get();
+                                                                                   ^^^^^^
+lib/core/db/database.dart:52:74: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/fulgencio.nicolas/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.31.0/lib/src/runtime/data_class.dart').
+            TecnicosCompanion.insert(nombre: 'Fulgencio Nicol├ís', email: 'fulgencio@oraenes.com'),
+                                                                         ^
+lib/core/db/database.dart:53:67: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/fulgencio.nicolas/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.31.0/lib/src/runtime/data_class.dart').
+            TecnicosCompanion.insert(nombre: 'Juan P├®rez', email: 'juan@oraenes.com'),
+                                                                  ^
+Waiting for connection from debug service on Chrome...             12,3s
+Failed to compile application.
